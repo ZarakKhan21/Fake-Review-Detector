@@ -54,6 +54,14 @@ def load_data() -> pd.DataFrame:
     return df
 
 
+def split(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """The one train/test split used everywhere (training and demo data)."""
+    train, test = train_test_split(
+        df, test_size=0.2, stratify=df["y"], random_state=SEED
+    )
+    return train, test
+
+
 def word_tfidf() -> TfidfVectorizer:
     return TfidfVectorizer(
         ngram_range=(1, 2), min_df=2, max_features=200_000, sublinear_tf=True
@@ -95,9 +103,9 @@ def scores(y_true, y_pred) -> dict[str, float]:
 
 def main() -> None:
     df = load_data()
-    x_train, x_test, y_train, y_test = train_test_split(
-        df["text"], df["y"], test_size=0.2, stratify=df["y"], random_state=SEED
-    )
+    train, test = split(df)
+    x_train, y_train = train["text"], train["y"]
+    x_test, y_test = test["text"], test["y"]
     print(f"Train: {len(x_train):,}  Test: {len(x_test):,}")
 
     results = {}

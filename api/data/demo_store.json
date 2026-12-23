@@ -1,0 +1,844 @@
+{
+ "reviews": [
+  {
+   "id": 1,
+   "category": "Movies & TV",
+   "rating": 4,
+   "text": "I like the story line, the characters are very funny, and the characters have a strong sense of humor",
+   "is_fake": true
+  },
+  {
+   "id": 2,
+   "category": "Movies & TV",
+   "rating": 2,
+   "text": "the story just didn't capture me. the plot feels .... lacking. it's not a movie I'd watch over again.\nthe biggest issue is that I feel there are no chemistry between the main characters and for a romantic film. geez. no wonder why they have a lot of mix reviews.",
+   "is_fake": false
+  },
+  {
+   "id": 3,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "He's up there with Elijah Wood and the rest of the cast.  There's a lot of good acting from the",
+   "is_fake": true
+  },
+  {
+   "id": 4,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "This is a series that has an inherent quality to it that is not lost on the viewer. The story is told very well and the characters are very well developed. There is no other movie that has this quality. Highly recommended. I was excited to see this movie. The acting is great. The story is well told and the story is very well told.",
+   "is_fake": true
+  },
+  {
+   "id": 5,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "I had seen this on tv years ago, but forgot how funny Rowan Atkinson is in this. If you've ever seen him in anything else (Blackadder, Mr. Bean) you'll want to add disc this to your collection.",
+   "is_fake": false
+  },
+  {
+   "id": 6,
+   "category": "Movies & TV",
+   "rating": 3,
+   "text": "Got this set here for $35 and you get a set of eight of the best films ever made.  Great DVD!  Great price and fast delivery.  Highly recommended.I enjoyed this movie.  It was good in a way.  I liked the movie.  The acting was good.  I love the story line.  The ending was good.  I also liked the ending.  I liked the ending.  The acting was good.  I love the ending.  I also liked the ending.  I liked the ending.  I love the ending.",
+   "is_fake": true
+  },
+  {
+   "id": 7,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "Excellent cast, storyline and very humorous. Don't miss out on this one.",
+   "is_fake": false
+  },
+  {
+   "id": 8,
+   "category": "Movies & TV",
+   "rating": 1,
+   "text": "Not at all like the original. The movie is just too slow. There is a lot of blood and guts in the film. The gore and gore is just not believable. I would recommend it to anyone who likes action movies. I was excited to see this movie. The acting is great. The story is well told and the story is very well told. I highly recommend it. It was a fun movie.",
+   "is_fake": true
+  },
+  {
+   "id": 9,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "THE BEGINING AGE OF MOTION PICTUES-THIS TIME  IN CHINA. ESSENTIAL TO FILM LOVERS.",
+   "is_fake": false
+  },
+  {
+   "id": 10,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": ". . . will enjoy this wonderful movie.  Sweet, comical, creative, touching.  SIt is such a delight to watch something that is truly entertaining.",
+   "is_fake": false
+  },
+  {
+   "id": 11,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "This movie was great.  It explained what the Arab people want to do to Christians and Jews.  They are also teaching their children to kill at a very young age.  These people have no love just hate. Islam is a terrible religion that keeps the women in bondage.",
+   "is_fake": false
+  },
+  {
+   "id": 12,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "As a supporter of Damien Echols and the rest of the WM3, I had to rent and see this film.",
+   "is_fake": false
+  },
+  {
+   "id": 13,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "Love all the Andy Griffith Shows with Don Knots starring in them.  Miss them.",
+   "is_fake": false
+  },
+  {
+   "id": 14,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "You get a mix of action, drama, suspense, etc.  If you've seen the anime, there's nothing I can think of that would surprise you.  Keep an eye on the price, I purchased this when it lowered from the $100s down to about $44.  The only complaint that I have is that the menu screen is a little hard to see because of the aqua background with white wording.",
+   "is_fake": false
+  },
+  {
+   "id": 15,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "I use this Blu-ray disc as a demo for my home theater, with a 110-inch projected image.  There are many times I do not have time to show a long movie to visitors who just want to see the theater in action, so showing a chapter from this disc is perfect.  Even teenagers, notoriously hard to please, love seeing this footage.  Well done.  I wonder if there will be a 4K version eventually, once that format catches on (assuming is does)?",
+   "is_fake": false
+  },
+  {
+   "id": 16,
+   "category": "Movies & TV",
+   "rating": 4,
+   "text": "I loved this series. The characters are all pretty typical, but a lot of them were given depth and a life of their own. I don't want to give away too much but I loved the alien twist. The plot was a little rushed but considering how short the anime is I think that can be forgiven. A must for all Mecha fans.\n\nAnd a awesome voice cast. Greg Ayres is always a treat.",
+   "is_fake": false
+  },
+  {
+   "id": 17,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "Miami Vice was a fantastic film. The story is very good and the characters are very believable. The acting is top notch and the story is very interesting. The acting was great and the movie was very well done. The acting was perfect",
+   "is_fake": true
+  },
+  {
+   "id": 18,
+   "category": "Movies & TV",
+   "rating": 2,
+   "text": "These women are pretty intense.  They are the best in the world.  They are strong and",
+   "is_fake": true
+  },
+  {
+   "id": 19,
+   "category": "Movies & TV",
+   "rating": 5,
+   "text": "Such a heartfelt movie. I saw it at the theater and I will watch it again.Very good.I love this movie! I am a huge",
+   "is_fake": true
+  },
+  {
+   "id": 20,
+   "category": "Movies & TV",
+   "rating": 4,
+   "text": "I love these Buster Keaton movies. They are some of his best work. The video quality is great on this set too. I'm completely satisfied with my purchase.",
+   "is_fake": false
+  },
+  {
+   "id": 21,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "Second one I've bought, one for me, one for daughter.  Recently suggested it to my brother as well.",
+   "is_fake": false
+  },
+  {
+   "id": 22,
+   "category": "Electronics",
+   "rating": 2,
+   "text": "keyboard only lasted about 3 months, I was on the road working when it went out and had to find one locally",
+   "is_fake": false
+  },
+  {
+   "id": 23,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "I ordered this Samsung 16GB microSDHC card on 10/29 from Amazon (Calvin and Hobbs).\nThe shipping time was estimated to be between 11/1 & 11/20.  The package arrived 10/31. Doesn't get much faster than that!\nThe Samsung card is perfect in my cell phone.  The card lives up to the hype of a class 10.  Highly recommended...will not disappoint.",
+   "is_fake": false
+  },
+  {
+   "id": 24,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "Works perfect with Bose headphones (quiet comfort 3). The cable looks like is good quality and the I love the fact that the 3.5mm connection is a straight connector so it is compatible with my iPhone 6S that has a bulky charging case.",
+   "is_fake": false
+  },
+  {
+   "id": 25,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "THE BEST CASE I EVER BOUGHT, IT FITS PERFECT, IT IS BEAUTIFUL, WILL BUY ANOTHER ONE!",
+   "is_fake": false
+  },
+  {
+   "id": 26,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "I just upgraded my internet to 300mb down and this helps bring in those incredibly fast speeds. Obviously it is easy to set up since it just plugins into the auxiliary cable.",
+   "is_fake": false
+  },
+  {
+   "id": 27,
+   "category": "Electronics",
+   "rating": 2,
+   "text": "I purchase this sleeve when I purchased my Acer 15 inch Chromebook and it does fit the laptop just fine but because of the large size it should have handles as it is too large and too heavy to one hand it like you would a tablet in a sleeve.",
+   "is_fake": false
+  },
+  {
+   "id": 28,
+   "category": "Electronics",
+   "rating": 1,
+   "text": "I am ashamed to say that I was enough of a sucker to have gone through three of these cassette adapters. The sound quality was terrible and for some odd reason the cables split exposing frayed wiring that eventually breaks and severing the connections also the tape mechanisms constantly make clicking and snapping sounds while in operation. I do not recommend this product to anyone. Try Sony's adapters.",
+   "is_fake": false
+  },
+  {
+   "id": 29,
+   "category": "Electronics",
+   "rating": 3,
+   "text": "this works about half of the time , does not support apple products either",
+   "is_fake": false
+  },
+  {
+   "id": 30,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "Fast SSD. Drop in a few bucks and you're good to go.\n\nThe only downside is that the case is a",
+   "is_fake": true
+  },
+  {
+   "id": 31,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "I love these.  they take the zap out of the iPad that was keeping me up at night.\nonce I used these, I slept happily.\n\nI actually bought more to keep them at each place I use my iPad.",
+   "is_fake": false
+  },
+  {
+   "id": 32,
+   "category": "Electronics",
+   "rating": 4,
+   "text": "Really nice case. The clear plastic has a nice feel. I will keep this case in my collection",
+   "is_fake": true
+  },
+  {
+   "id": 33,
+   "category": "Electronics",
+   "rating": 2,
+   "text": "I thought it would be kind of cool to have and have tried it for a couple different things but it just doesn't give you desirable shots.",
+   "is_fake": false
+  },
+  {
+   "id": 34,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "Works great for holding our flat screen on the wall. Our TV is 70 inches and it holds no problem. Easy to install.",
+   "is_fake": false
+  },
+  {
+   "id": 35,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "Perfect for my intended use. I did not purchase this for anything camera related but rather for my Nintendo 2DS with the Trigger Grip. It fits perfectly and even allows room in the other compartment for 3DS folding headphones and charger. A complete travel pack for my 2DS and accessories.",
+   "is_fake": false
+  },
+  {
+   "id": 36,
+   "category": "Electronics",
+   "rating": 4,
+   "text": "This product does exactly what I needed.  I converted from digital output to analog input.  Just as advertized.  It is plenty sexy, but it is now hidden behind a dresser.",
+   "is_fake": false
+  },
+  {
+   "id": 37,
+   "category": "Electronics",
+   "rating": 1,
+   "text": "The PS2 connection from my mouse did not fit all the way into this adapter.  The adapter nor the mouse were recognized by the computer.  However, seeing as it was shipped from China, the adapter arrived well within the time frame indicated.",
+   "is_fake": false
+  },
+  {
+   "id": 38,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "I first bought a knock off, but it stopped working after a few weeks. The Apple one is still working.",
+   "is_fake": false
+  },
+  {
+   "id": 39,
+   "category": "Electronics",
+   "rating": 1,
+   "text": "It broke the first time I got it, then it broke again never buy this product. It is so expensive for a piece of garbage.",
+   "is_fake": false
+  },
+  {
+   "id": 40,
+   "category": "Electronics",
+   "rating": 5,
+   "text": "In my experience, acer has not always made the best devices.  But this tablet honestly surprised me.  I was looking at a surface pro 4 with similar specs but Acer was hundreds of dollars cheaper and included the keyboard and pen and the fold out stand is nice so I thought I would give it a shot and it's been great.  It's fast, has plenty of storage, and that 8gb of ram makes a big difference.  I would recommend this over a surface pro 4 or a laptop.",
+   "is_fake": false
+  },
+  {
+   "id": 41,
+   "category": "Pet Supplies",
+   "rating": 4,
+   "text": "I have two old kitties and both love the taste. I will keep this for the next couple of months. Great product!Works great.",
+   "is_fake": true
+  },
+  {
+   "id": 42,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "My cat is quite used to me clipping her claws. I had no problem putting these on her. But I do recommend the clear ones as another poster said. It's easier to see how much glue you put in there.",
+   "is_fake": false
+  },
+  {
+   "id": 43,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "My girls are not crazy about dry food, but when I include some of this surf and turf, . . . they eat it all.",
+   "is_fake": false
+  },
+  {
+   "id": 44,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "I use this treat for training my 5 months puppy. He loves it. Only A first few time he ate this treat, his stool got a little soft. I guess his tummy was adjusting to the new food.",
+   "is_fake": false
+  },
+  {
+   "id": 45,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "I've used Royal Canin foods, both prescription and regular retail, for years. All of our pets have been fed Royal Canin products and seem really healthy with healthy coats and excellent body function. This type was recommended by our vet because our rescue kitty was putting on too much weight; it fills her up even with the small amount she's given twice a day.",
+   "is_fake": false
+  },
+  {
+   "id": 46,
+   "category": "Pet Supplies",
+   "rating": 4,
+   "text": "I went to petsmart to get a puppy pen and they were double the price than what amazon offered. Very study and great for putting a puppy/ dog in when you can't keep a eye on them. Only gave it 4 stars because it isn't the easiest thing to fold back together. Otherwise Recommend.",
+   "is_fake": false
+  },
+  {
+   "id": 47,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "Durable and high quality. Our dog has been on the fence for a long time, and this",
+   "is_fake": true
+  },
+  {
+   "id": 48,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "My two cats love these fur teasers. I put one on a long pole  ( made by the same company with feathers ) and my cats were jumping and stalking this fur teaser to the point that I could hardly put it away without them trying to grab it and take it to hide. You will have a lot of fun and bonding time with your cat(s) with this toy !",
+   "is_fake": false
+  },
+  {
+   "id": 49,
+   "category": "Pet Supplies",
+   "rating": 3,
+   "text": "I purchased this because i misplaced my higher end grooming set when we moved.\nIt works as expected but it's also incredibly loud, vibrates much more than our old said and our dog is terrified.\nIt will do the job though.",
+   "is_fake": false
+  },
+  {
+   "id": 50,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "They are extremely well made.  Quality stitching and all I have ordered from them have been correct color and lettering.",
+   "is_fake": false
+  },
+  {
+   "id": 51,
+   "category": "Pet Supplies",
+   "rating": 3,
+   "text": "Great if you use it as a hat! Otherwise, who can see it when your dog's looking down or it's otherwise obscured? I found this use makes the most sense: Unexpected so it gets the attention I want, which is for SMALL dogs to stay away (NOT all dogs)! Don't worry folks: When the walk starts his scowl turned into a huge smile!",
+   "is_fake": false
+  },
+  {
+   "id": 52,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "I have 3 dogs and 2 tend to be picky eaters.  No one every objects to Milo treats, esoecially the bef sausage,",
+   "is_fake": false
+  },
+  {
+   "id": 53,
+   "category": "Pet Supplies",
+   "rating": 3,
+   "text": "This was a replacement for another, much softer frisbee that my dog loved but is no longer made.  Unfortunately this one is not nearly as soft but it's the best I have found. One has to be careful as teeth marks in it can be sharp due to its less than pliable and tougher construction.",
+   "is_fake": false
+  },
+  {
+   "id": 54,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "It outlasted my tank heater, and it kept the water in the tank from dripping. I was pretty disappointed.",
+   "is_fake": true
+  },
+  {
+   "id": 55,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "Works well, doesn't leak, and our little dog can drink out of the cap easily.  It looks very nice, too.",
+   "is_fake": false
+  },
+  {
+   "id": 56,
+   "category": "Pet Supplies",
+   "rating": 5,
+   "text": "This is the best treat bag ever!!!  It's easy to open and close while having both hands free.  Would definitely purchase again.  I've tried three other bags and this is the only one that is now in our home",
+   "is_fake": false
+  },
+  {
+   "id": 57,
+   "category": "Pet Supplies",
+   "rating": 4,
+   "text": "once I get used to it for the first time, I'm sure it will be find.  Thank you.",
+   "is_fake": false
+  },
+  {
+   "id": 58,
+   "category": "Pet Supplies",
+   "rating": 2,
+   "text": "These hairball treats haven't been our cats favorite.  I break each treat in half & mix with a few Temptations treats. They will eat the Temptations treats and avoid the hairball treats. If I leave the hairball treats out for the cats, the treats get hard and I have to throw away. I'll continue to look for something that works and that our cats will eat.",
+   "is_fake": false
+  },
+  {
+   "id": 59,
+   "category": "Pet Supplies",
+   "rating": 3,
+   "text": "Really like it but mine started getting really loud after not even a month. I oil the blade and clean it properly but sometimes the switch to change sizes sticks and also the 10 will randomly start catching hair. Which really sucks because I use that more than any of the other lengths..",
+   "is_fake": false
+  },
+  {
+   "id": 60,
+   "category": "Pet Supplies",
+   "rating": 2,
+   "text": "The sizing on this harness is a little too big for my 29 lb dog, but I'm glad she's not a huge chewer. ",
+   "is_fake": true
+  },
+  {
+   "id": 61,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "This doll is very pretty.  She is very soft and cuddly, and the baby has",
+   "is_fake": true
+  },
+  {
+   "id": 62,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "The Easter bunny brought this for my 4 year old daughter!  She LOVES IT!!! She totally thinks it's the real deal. The items are sturdy, far beyond dollar store play makeup plastic. The perfect gift for my daughter.",
+   "is_fake": false
+  },
+  {
+   "id": 63,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "This is one of the few ones I bought as a gift.  My son loves this one.I bought this for my son for Christmas and he absolutely loves it.  It's a lot of fun and he loves it so much that it's going to make him happy.  He's a big fan of the Ghostbusters and has been getting a lot of laughs out of this toy.  It's a very fun toy for all ages.  I like that the toy is made from recycled materials and that it",
+   "is_fake": true
+  },
+  {
+   "id": 64,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "Smaller than I thought and looks a little bit more like a real G1. I was hoping to get a real G1 but, I can't get a",
+   "is_fake": true
+  },
+  {
+   "id": 65,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "Perfect size for my little one. The pieces are sturdy and the pieces fit well in the cup.",
+   "is_fake": true
+  },
+  {
+   "id": 66,
+   "category": "Toys & Games",
+   "rating": 1,
+   "text": "the product i recieved was not as pictured had the wrong battery connections  ! I can not charge this or use it!",
+   "is_fake": false
+  },
+  {
+   "id": 67,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "I bought these to go with the Noah's ark.  They are really nice and they all fit in the ark.  My grandson loves them!",
+   "is_fake": false
+  },
+  {
+   "id": 68,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "Kept the kids entertained for hours. The pieces are sturdy and the puzzle is well made.",
+   "is_fake": true
+  },
+  {
+   "id": 69,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "Love this.  We are doing My Father's World Exploring Countries and Cultures this year for our homeschool and this globe is perfect.  To top it off, this will be a permanent piece in our home even when we're not doing school.",
+   "is_fake": false
+  },
+  {
+   "id": 70,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "I have purchased a total of 4 of these Whipple sets.  My son and 2 older daughters each got one and absolutely loved making these creations.  They had so much fun with it that we bought one for their cousin for her birthday, too.  I've got an adorable little pie keychain now to show for it!",
+   "is_fake": false
+  },
+  {
+   "id": 71,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "It is a sturdy game and was as described.  I thought my special needs grandson would enjoy the Operation Game but it provided only a few hours of entertainment.",
+   "is_fake": false
+  },
+  {
+   "id": 72,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "I think that this is a great toy for a one+ year old.  She pushes the buttons and something happens...noises, music or talking.  As she gets older, she will better understand how to use the toy to facilitate her learning. And it is durable enough to last until she is older!",
+   "is_fake": false
+  },
+  {
+   "id": 73,
+   "category": "Toys & Games",
+   "rating": 4,
+   "text": "Was a gift, not extrememly happy with product. It had alot of paint issues, glue issues and I had to attempt to correct the problem myself. Ive bought other POP Funko toys and not had this issue before. Not very happy w this purchase",
+   "is_fake": false
+  },
+  {
+   "id": 74,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "I had to drill larger holes in order for this part to fit and it still has a bit of friction from that process..",
+   "is_fake": false
+  },
+  {
+   "id": 75,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "As others stated it will tip easily but my 3yr old still loved it and I wouldn't abandon him in it anyways.",
+   "is_fake": false
+  },
+  {
+   "id": 76,
+   "category": "Toys & Games",
+   "rating": 4,
+   "text": "Great pool for a baby.  She loves the swimming pool.  She also loves the baby float.  She loves the baby bed, baby crib, and baby pillow.  She also loves to play with her baby in the pool.  I wish it had a little more depth",
+   "is_fake": true
+  },
+  {
+   "id": 77,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "My niece and nephew loved this set and the materials are good.  My 2 year old has a",
+   "is_fake": true
+  },
+  {
+   "id": 78,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "The toys inside you have to assemble. But they are micro toys and can be tuff to put together. Assembly instructions are easy, but the parts are small and tuff on the fingers to snap into place. My fingers started to hurt just after the first toy. Not recommend for young kids, parts are way to small and easy to swallow. After the toy is assembled, they are easy to pose and play with.",
+   "is_fake": false
+  },
+  {
+   "id": 79,
+   "category": "Toys & Games",
+   "rating": 3,
+   "text": "That really summarizes this toy, and it's an excellent addition to our growing collection of the Clue.\n\nI had a blast with this and am happy with the purchase. I would definitely recommend this toy to any Clue fan.I bought this as a gift for my daughter for Christmas and she loves it! I think it will be a great addition to our collection of Star Wars collectibles. It is very durable and seems sturdy to us. I like that the pieces are not colored like",
+   "is_fake": true
+  },
+  {
+   "id": 80,
+   "category": "Toys & Games",
+   "rating": 5,
+   "text": "We have had this for years and the kids still love to hop on it.",
+   "is_fake": false
+  },
+  {
+   "id": 81,
+   "category": "Books",
+   "rating": 5,
+   "text": "This was a great story. Somehow the description was different than what I thought the story to be about but nonetheless this was a great read. Looking forward to part two.",
+   "is_fake": false
+  },
+  {
+   "id": 82,
+   "category": "Books",
+   "rating": 2,
+   "text": "I was so disappointed at the end of this book. Main characters are so blah. No personalities at all. Storyline is confusing and vague. I kept thinking that there would be a twist in the story where everything came together and made sense. It never did happen and I was left thinking...is it me? This book received outrageously good reviews, but the plot was so abstract, that I never made a connection with it at all. Really sad and disappointed. :-(  On to the next book",
+   "is_fake": false
+  },
+  {
+   "id": 83,
+   "category": "Books",
+   "rating": 5,
+   "text": "Ms Binchy expresses in the simplest of terms ... The humanness of the ordinary person. It's a fragile embrace that this writer bestows on each character. In a few short words she creates a bond between readers and her characters. She's a lovely writer who seamlessly brings ideals to the forefront.",
+   "is_fake": false
+  },
+  {
+   "id": 84,
+   "category": "Books",
+   "rating": 3,
+   "text": "Easy read - for me - but not what I was looking for to use as a Book Club review.  Great message in the overall story, and the characters come alive even in the short story.  I enjoyed it.",
+   "is_fake": false
+  },
+  {
+   "id": 85,
+   "category": "Books",
+   "rating": 5,
+   "text": "Started at the beginning of the Alex Cross series and I can't wait for the next book as I get through each.\nI'm glad that he has other series I can read once I finish the Cross books.\nThank you for writing in the way that keeps me wanting more!",
+   "is_fake": false
+  },
+  {
+   "id": 86,
+   "category": "Books",
+   "rating": 5,
+   "text": "Seems I love anything by an evanovich! Seriously, I enjoyed this book for the rich characterization. I could have been holly. Would love to meet Logan . And who doesn't love a star baseball player ? And his lovely, conniving wife? It all adds up to a lot of fun, some hurt feelings, a bunch of drama, and a good read!",
+   "is_fake": false
+  },
+  {
+   "id": 87,
+   "category": "Books",
+   "rating": 5,
+   "text": "I would recommend this book to anyone who enjoys and understands Greek mythology. The author is adept at presenting the material from the point of view of Patroclus. I began to wonder how she was going to pull off the ending, since Patroclus is killed before Achilles, but the ending totally works. It is sensitive and emotional. I really enjoyed the book.",
+   "is_fake": false
+  },
+  {
+   "id": 88,
+   "category": "Books",
+   "rating": 4,
+   "text": "This was a nice change from Grisham's legal thrillers. It was a fun read with relatable characters. Very enjoyable, a quick read.",
+   "is_fake": false
+  },
+  {
+   "id": 89,
+   "category": "Books",
+   "rating": 5,
+   "text": "Could not stop reading this book. Action packed, emotional, crazy...\n\nHighly recommend. Quick read.",
+   "is_fake": false
+  },
+  {
+   "id": 90,
+   "category": "Books",
+   "rating": 5,
+   "text": "I enjoyed this book very much.  I would highly recommend this book for anyone who loves a warm, fuzzy, heartwarming story.",
+   "is_fake": false
+  },
+  {
+   "id": 91,
+   "category": "Books",
+   "rating": 5,
+   "text": "The rare book that lives up to its rave reviews. I am always looking for books that tell the story of ordinary people living their lives. People that one can believe in. People with their flaws, but also capable of passion and compassion. The reader believes in these people and wishes them well. Ordinary lives become extraordinary.\n\nThe book is paired with Home, which is as good in a different way.",
+   "is_fake": false
+  },
+  {
+   "id": 92,
+   "category": "Books",
+   "rating": 5,
+   "text": "OSHO a Great Master like that. The characters are well developed and believable, and the story is well told. The story is well",
+   "is_fake": true
+  },
+  {
+   "id": 93,
+   "category": "Books",
+   "rating": 5,
+   "text": "This book was just what I expected, after seeing and hearing the author speak at our Head Start conference. I was not able to put the book down. She followed up and went into more detail about her life as a child/teenager in the foster system and how she was able to pull herself up and be the sucessful intelligent woman she is.  The book at times makes you realize that we are all fortunate and that bad situations can turn out good in the end.",
+   "is_fake": false
+  },
+  {
+   "id": 94,
+   "category": "Books",
+   "rating": 3,
+   "text": "Read this for the book of the month literary class at the library.  Lawyer, over achiever, and all round rich kid loses sister.  She claimed to read a book a day in order to handle who overwhelming grief.  You decide.",
+   "is_fake": false
+  },
+  {
+   "id": 95,
+   "category": "Books",
+   "rating": 5,
+   "text": "Yea, pretty basic stuff I guess. I wish I had this info presented to me so organized and clear when I was a teen. I can't even fathom the pain and suffering I could have avoided. A great gift for any young person who matters in your life. Most adults could learn a thing or two as well.",
+   "is_fake": false
+  },
+  {
+   "id": 96,
+   "category": "Books",
+   "rating": 1,
+   "text": "I have previously enjoyed many of the books by John Grisham.  He is a master at keeping readers interested.  I look forward to his next book",
+   "is_fake": true
+  },
+  {
+   "id": 97,
+   "category": "Books",
+   "rating": 5,
+   "text": "I love this series.  Keeps getting better and better.  Love the action, the comedy, the love scenes.... Everything!!!!  Keep them coming, please!",
+   "is_fake": false
+  },
+  {
+   "id": 98,
+   "category": "Books",
+   "rating": 2,
+   "text": "The author documents her sad life of nymphomania while seeking the elusive - joy.\nI was expecting an insight to her relationship with Henry Miller during the Paris years.\nIt post-Paris, the American years, when Miller had gained some fame and notoriety.\nHe showed up broke, horny and looking for what money she could spare.\n\nI suggest a more accurate title for this book, \"Bored with Copulation\" by Inane Nincompoop.\nDon't expect this shoddy diary to enhance your bag of sexual tricks to surprise your lover.",
+   "is_fake": false
+  },
+  {
+   "id": 99,
+   "category": "Books",
+   "rating": 3,
+   "text": "It is fast reading, and somewhat predictable . Good for beach or commute.  Didn't generate that much discussion in book club",
+   "is_fake": false
+  },
+  {
+   "id": 100,
+   "category": "Books",
+   "rating": 5,
+   "text": "I teach with this. Many excellent selections. Pretty good on how to write about lit. Well-made sample essays on the stories and poems. I just miss the study questions - but then, having to come up with my own is a learning challenge! The price is wonderful too. Also, the book holds up well with many semesters of abuse!!!",
+   "is_fake": false
+  },
+  {
+   "id": 101,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "Really nice, solid worth every cent. Have given a few of these are presents and EVERYONE goes on and on about how nice they are. High quality and something you will be happy to own. They are about as big as a sliver dollar so you can put them in a clear coin holder if you like to sane wear and tear and to keep it nice and shiny.",
+   "is_fake": false
+  },
+  {
+   "id": 102,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "I was very impressed with the product.  The laser cutting did a great job.  There is one little wave around one of the ears but it does not affect function or safety and can only be viewed from a few inches out.\n\nOverall, great product and fast shipping.  I would buy again (and likely will).  I've never shot steel before and I probably won't go back to paper after this.",
+   "is_fake": false
+  },
+  {
+   "id": 103,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "This is a great light for the price.  Seriously it far exceeds my expectations and I happily recommend it to all who ask about it when out for a ride.",
+   "is_fake": false
+  },
+  {
+   "id": 104,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "I noticed some rodents hiding in the corners of the stove.  I pulled up the lid and we went down the stairs to the lake.  The dog was not happy about it and he started to run away.  I took a shot at the dogs and they all ran away.  We put a small",
+   "is_fake": true
+  },
+  {
+   "id": 105,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "Needed to add camo to my single shot 12 ga. for turkey season. The pattern didn't look like my jacket, which is also Realtree, but was random and camouflaged it nicely. Being a gun that was handed down to me I didn't want to damage it and the Camo Form kept the briars from scratching the finish. IF IT GETS WET TAKE IT OFF,LET THE CAMO FORM DRY AND CLEAN THE GUN!",
+   "is_fake": false
+  },
+  {
+   "id": 106,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "For the price I bought 2. I am a little worried the grip, should it get blood on it, that it will become too slippery. For use on hogs, I think it will be fine. The hook is quite sharp too.",
+   "is_fake": false
+  },
+  {
+   "id": 107,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "Would be nice it rail were some how removeable. Have it mounted on my 20 gauge and it is kinda tricky to put spacers in place",
+   "is_fake": false
+  },
+  {
+   "id": 108,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "Used this on a Ruger LC9.  After trimming it to fit for length , I heated it and installed it.  It takes some effort to slip it on, but it fit nicely and is exactly what I was hoping for.",
+   "is_fake": false
+  },
+  {
+   "id": 109,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "This is the old style, anodized aluminum. I will not make a new one. Great product. Great price. I am a 32 year old man, so it is not that big of a deal. Just a little thin on the bottom.",
+   "is_fake": true
+  },
+  {
+   "id": 110,
+   "category": "Sports & Outdoors",
+   "rating": 2,
+   "text": "The clamp tube started to go off and the chain broke.\n\nThe only reason I ordered this is because I had to replace the",
+   "is_fake": true
+  },
+  {
+   "id": 111,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "For about $20 it's a nice little item.  I've also used it for a few hours and it's holding up pretty well.  I bought the Treme version of it and it's holding up pretty well.  I would recommend it.I bought this for",
+   "is_fake": true
+  },
+  {
+   "id": 112,
+   "category": "Sports & Outdoors",
+   "rating": 4,
+   "text": "Once again, for the $1.99 these are fine BUT the real negative in my opinion, is the fact that the end is crimped in and will not stay in forever..Other than that I'm really happy with this brush. The bristles seem to be really sturdy and have held up over the past 3 cleanings. Content with them and will continue to use and purchase. Thanx and God bless.",
+   "is_fake": false
+  },
+  {
+   "id": 113,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "Pleasantly suprised. Caught quite a few flies and was very comfortable.\n\nThe only reason I gave it 4 stars is that the plastic parts are very small, and the cover is very",
+   "is_fake": true
+  },
+  {
+   "id": 114,
+   "category": "Sports & Outdoors",
+   "rating": 3,
+   "text": "No carry handle as some others noted. Spend a little more and buy a better battery box. Get the Minn Kota battery box.",
+   "is_fake": false
+  },
+  {
+   "id": 115,
+   "category": "Sports & Outdoors",
+   "rating": 1,
+   "text": "What a horrible product.  Horrible!  Why would someone sell a product without a valve for inflation?  That is correct.  No valve.  No way to put air in it--it does contain air so it can leak out; and, it does.",
+   "is_fake": false
+  },
+  {
+   "id": 116,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "Best of the lot of the containers, the materials are good, and the lid is strong and sturdy.",
+   "is_fake": true
+  },
+  {
+   "id": 117,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "I now want these in a larger size. I've also used them for a few hours in a cave. The seams are solid and they have a nice feel to them. I have had no issues with the seams becoming loose.",
+   "is_fake": true
+  },
+  {
+   "id": 118,
+   "category": "Sports & Outdoors",
+   "rating": 3,
+   "text": "Giving this 3 stars because although the pump itself is good, I could not fit it on my 48\" bike!",
+   "is_fake": false
+  },
+  {
+   "id": 119,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "My husband loves these shoes. They have the wide toe pads that are nice for wearing in the summer",
+   "is_fake": true
+  },
+  {
+   "id": 120,
+   "category": "Sports & Outdoors",
+   "rating": 5,
+   "text": "Best EDC for Work I ever bought. Can cut with the nose by pushing or us it as scraper.  Strong little knife.  I love it.",
+   "is_fake": false
+  }
+ ]
+}
